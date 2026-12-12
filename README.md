@@ -4,7 +4,7 @@
 > Payap University, Department of international Business Management<br />
 > San Kapheang, Chiang Mai 50130, Thailand<br />
 
-> As a second-year International Business Management student at Payap University, I am interested in developing my knowledge of business and management. I value responsibility, teamwork, and continuous learning. I am eager to gain practical experience, improve my communication skills, and prepare for future career opportunities.
+> As a second-year International Business Management student at Payap University, I am interested in developing my knowledge of business and management. I value responsibility, teamwork, and continuous learning. I am eager to gain practical experience, improve my communication skills, and prepare for future career opportunities. 
 
 # Education
 * San Private High School
